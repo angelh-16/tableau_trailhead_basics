@@ -14,9 +14,12 @@ Complete two Tableau Trailhead modules asynchronously and submit proof of comple
 ![screenshot](images/modules.png) 
 
 ## Tableau Public Visualization
-URL: [link]()
+I used the Great British Baking Show example, showing the relationship between gender of bakers and those who did well.
 
-![screenshot](images/tpv.png) 
+URL: [link](https://public.tableau.com/views/GreatBritishBakeOffGendervsDidWell/Sheet2?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+![screenshot](images/tpv1.png) 
+![screenshot](images/tpv2.png) 
 
 ## Reflection
  - **Data Storytelling:**  
